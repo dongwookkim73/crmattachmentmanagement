@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AttachmentStorage.Core/AttachmentStorage.Core.csproj" />
+    <Project Path="src/AttachmentStorage.Functions/AttachmentStorage.Functions.csproj" />
+    <Project Path="src/AttachmentStorage.Migration/AttachmentStorage.Migration.csproj" />
+    <Project Path="src/AttachmentStorage.Plugins/AttachmentStorage.Plugins.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AttachmentStorage.Tests/AttachmentStorage.Tests.csproj" />
+  </Folder>
+</Solution>

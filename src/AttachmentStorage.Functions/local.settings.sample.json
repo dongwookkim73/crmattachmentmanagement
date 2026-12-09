@@ -1,0 +1,33 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+
+    "AttachmentStorage__StorageAccounts__primary__BlobServiceUri": "https://<account>.blob.core.windows.net",
+    "AttachmentStorage__StorageAccounts__primary__Container": "crm-attachments",
+    "AttachmentStorage__StorageAccounts__primary__OriginalsContainer": "crm-attachments-originals",
+
+    "AttachmentStorage__Environments__prod__OrganizationId": "00000000-0000-0000-0000-000000000000",
+    "AttachmentStorage__Environments__prod__Url": "https://<org>.crm5.dynamics.com",
+    "AttachmentStorage__Environments__prod__StorageAlias": "primary",
+    "AttachmentStorage__Environments__prod__DeletePolicy": "DeleteIfOwner",
+    "AttachmentStorage__Environments__prod__MinFileSizeBytes": "0",
+
+    "AttachmentStorage__Environments__uat__OrganizationId": "11111111-1111-1111-1111-111111111111",
+    "AttachmentStorage__Environments__uat__Url": "https://<org-uat>.crm5.dynamics.com",
+    "AttachmentStorage__Environments__uat__StorageAlias": "primary",
+    "AttachmentStorage__Environments__uat__DeletePolicy": "Retain",
+
+    "AttachmentStorage__Compression__Enabled": "true",
+    "AttachmentStorage__Compression__ThresholdBytes": "2097152",
+    "AttachmentStorage__Compression__TargetRatio": "0.2",
+    "AttachmentStorage__Compression__KeepOriginal": "false",
+    "AttachmentStorage__Compression__OriginalAccessTier": "Cold",
+
+    "AttachmentStorage__Sas__LifetimeMinutes": "5",
+
+    "Sweep__Schedule": "0 0 18 * * *",
+    "Sweep__MaxRecordsPerRun": "5000"
+  }
+}
